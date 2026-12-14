@@ -1,5 +1,5 @@
 - I’m not interested in anything in particular.
 - Mostly contributing to Home Assistant marketplace at the moment, or other self hosted projects.
 - Always glad to help with proxmox and KVM related issues.
-- I’m looking to collaborate on python or any other programming language.
+- Language of choice is Python but I usually adopt the programming language of the project I'm contributing to.
 - How to reach me: github@siwa.it.com
