@@ -1,5 +1,5 @@
-
-- 👀 I’m not interested in anything in particular.
-- 🌱 I’m currently learning javascript.
-- 💞️ I’m looking to collaborate on python or any other programming language.
-- 📫 How to reach me: github@siwa.it.com
+- I’m not interested in anything in particular.
+- Mostly contributing to Home Assistant marketplace at the moment, or other self hosted projects.
+- Always glad to help with proxmox and KVM related issues.
+- I’m looking to collaborate on python or any other programming language.
+- How to reach me: github@siwa.it.com
